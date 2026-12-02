@@ -1,0 +1,7 @@
+pelabuhan
+pelabuhan.exe
+*.o
+*.obj
+*.out
+.vscode/
+.idea/
