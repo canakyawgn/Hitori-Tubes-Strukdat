@@ -73,7 +73,3 @@ Program tidak memakai `vector`, `map`, `list`, atau `sort`, tidak memakai global
 
 - **Nama kelompok:** HITORI
 - **Anggota:** Made Ayu Canakya Wiguna Giri / 103012300161
-
-## Catatan pengembangan
-
-Ini versi awal yang dapat dikembangkan dan diuji lebih lanjut sebelum presentasi. Data hanya berada di memori saat program berjalan. Program tidak melakukan input tanggal, database, maupun penyimpanan permanen. Silakan lakukan pengujian manual dan review kode bersama asisten praktikum.
