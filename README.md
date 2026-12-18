@@ -71,8 +71,8 @@ Program tidak memakai `vector`, `map`, `list`, atau `sort`, tidak memakai global
 
 ## Anggota kelompok
 
-- **Nama kelompok:** Bocchi the Coder! (sesuaikan jika berbeda)
-- **Anggota:** (isi nama & NIM sendiri)
+- **Nama kelompok:** HITORI
+- **Anggota:** Made Ayu Canakya Wiguna Giri / 103012300161
 
 ## Catatan pengembangan
 
